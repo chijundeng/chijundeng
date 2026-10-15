@@ -11,4 +11,4 @@ Hi there! I’m <em>Chijun</em>, a PhD student at Fudan University focusing on *
 
 - Network Neuroscience 🕸️ 
 - Deep Learning and Large Language Models (LLMs) 🔥
-- Recommendation systems (I previously worked as an algorithm engineer at Kuaishou Technology 🧑‍💻)
+- Recommendation systems (I previously worked as an algorithm engineer 🧑‍💻)
