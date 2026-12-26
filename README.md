@@ -14,7 +14,7 @@ Hi there! I’m <em>Chijun</em>, a PhD student at Fudan University focusing on *
 - Recommendation systems (I previously worked as an algorithm engineer 🧑‍💻)
 
 ### 🧠 Mind Theory Playground
-24 free browser games about how we think and understand each other, in English, 中文, Español and Français.
+I developed 24 free browser games inspired by research on theory of mind, social understanding and reasoning. Play in English, 中文, Español or Français.
 
 <p align="center">
 <a href="https://chijundeng.github.io/mind-theory-playground/ball.html"><img src="https://chijundeng.github.io/mind-theory-playground/img/card-ball.webp" width="24%" alt="Ball Detective"></a>
