@@ -5,7 +5,8 @@
 </p>
 
 ### 🎓 About Me
-Hi there! I’m <em>Chijun</em>, a PhD student at Fudan University focusing on **brain imaging** and **computational neuroscience**, especially **autism spectrum disorder (ASD)**. My research aims to uncover the dynamic architecture of the brain across the human lifespan and to understand the neural mechanisms underlying ASD.
+
+Hi there! I'm <em>Chijun</em>, a PhD student at Fudan University working on **brain imaging** and **computational neuroscience**. I study how the brain changes across the human lifespan and the neural mechanisms underlying neuropsychiatric disorders.
 
 ### 👻 Interests
 
