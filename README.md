@@ -1,7 +1,7 @@
 <h2 align="center">Welcome to My Braintopia</h2>
 
 <p align="center">
-  <em>Neuroscience isn't just about neurons - it's about why we're human.</em>
+  <em>花开堪折直须折 莫待无花空折枝</em>
 </p>
 
 ### 🎓 About Me
